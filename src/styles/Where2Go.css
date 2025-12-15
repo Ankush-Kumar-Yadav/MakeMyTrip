@@ -1,0 +1,151 @@
+.where2go-section {
+  padding: 60px 40px;
+  background: white;
+  margin-top: 0;
+  font-family: "Lato", sans-serif;
+}
+
+/* ================= CONTAINER ================= */
+.where2go-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ================= HEADER ================= */
+.section-header {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+}
+
+/* ================= GRID ================= */
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* ================= CARD ================= */
+.destination-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+.destination-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= IMAGE ================= */
+.destination-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.destination-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.destination-card:hover .destination-image {
+  transform: scale(1.1);
+}
+
+.destination-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 60px;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.6),
+    transparent
+  );
+}
+
+/* ================= CONTENT ================= */
+.destination-info {
+  padding: 16px;
+}
+
+.destination-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.destination-description {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+/* ================= BREAKPOINTS ================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .section-title {
+    font-size: 22px;
+  }
+
+  .destination-image-wrapper {
+    height: 160px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .where2go-section {
+    padding: 40px 20px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .destinations-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+  }
+
+  .destination-image-wrapper {
+    height: 140px;
+  }
+
+  .destination-info {
+    padding: 14px;
+  }
+
+  .destination-name {
+    font-size: 16px;
+  }
+
+  .destination-description {
+    font-size: 12px;
+  }
+}
+
+/* Very small mobiles */
+@media (max-width: 480px) {
+  .destination-image-wrapper {
+    height: 130px;
+  }
+
+  .destination-name {
+    font-size: 15px;
+  }
+}

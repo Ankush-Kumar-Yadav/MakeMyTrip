@@ -1,0 +1,186 @@
+.main-booking-tabs {
+  background-color: transparent;
+  padding: 0;
+  position: relative;
+  z-index: 20;
+  font-family: "Lato", sans-serif;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* ================= CONTAINER ================= */
+.tabs-container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  height: 72px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  position: relative;
+}
+
+.tabs-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* ================= TAB ITEM ================= */
+.tab-item {
+  flex: 0 0 auto;
+  min-width: 88px;
+  height: 100%;
+  padding: 10px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  position: relative;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+  color: #666;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.tab-item:hover {
+  color: #1e40af;
+  background-color: rgba(30, 64, 175, 0.05);
+}
+
+.tab-item.active {
+  color: #1e40af;
+  border-bottom-color: #1e40af;
+}
+
+.tab-item.active .tab-label {
+  font-weight: 600;
+}
+
+/* ================= ICON ================= */
+.tab-icon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tab-icon .icon-svg {
+  width: 26px;
+  height: 26px;
+  color: currentColor;
+}
+
+/* ================= LABEL ================= */
+.tab-label-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tab-label {
+  font-size: 12px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* ================= BADGE ================= */
+.new-badge-tab {
+  background: #8b5cf6;
+  color: white;
+  font-size: 8px;
+  font-weight: 700;
+  padding: 2px 4px;
+  border-radius: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  line-height: 1;
+}
+
+/* ================= INDICATOR ================= */
+.tab-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #1e40af, #3b82f6);
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+  .tabs-container {
+    height: 68px;
+  }
+
+  .tab-item {
+    min-width: 80px;
+    padding: 8px 14px;
+  }
+
+  .tab-icon {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .main-booking-tabs {
+    margin-top: 24px;
+  }
+
+  .tabs-container {
+    border-radius: 8px;
+    height: 64px;
+    padding: 0 8px;
+  }
+
+  .tab-item {
+    min-width: 72px;
+    padding: 8px 12px;
+  }
+
+  .tab-label {
+    font-size: 11px;
+  }
+
+  .tab-icon .icon-svg {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* ================= VERY SMALL MOBILE ================= */
+@media (max-width: 480px) {
+  .tabs-container {
+    height: 60px;
+  }
+
+  .tab-item {
+    min-width: 68px;
+  }
+
+  .tab-label {
+    font-size: 10px;
+  }
+}

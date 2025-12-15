@@ -1,0 +1,24 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.main-content {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  background: #f5f5f5;
+}
+
+.hotel-search-placeholder {
+  text-align: center;
+  padding: 100px 20px;
+  color: white;
+  font-size: 24px;
+  font-weight: 500;
+}
+

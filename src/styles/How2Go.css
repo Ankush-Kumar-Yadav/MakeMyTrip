@@ -1,0 +1,152 @@
+/* ================= HOW TO GO SECTION ================= */
+.how2go-section {
+  padding: 40px;
+  background: #ffffff;
+  font-family: "Lato", sans-serif;
+  border-top: 1px solid #e5e7eb;
+}
+
+.how2go-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ================= GRID ================= */
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* ================= CARD ================= */
+.option-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.option-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  border-color: #1e40af;
+}
+
+/* ================= IMAGE ================= */
+.option-image-wrapper {
+  width: 60px;
+  height: 60px;
+  min-width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f7fa;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.option-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ================= CONTENT ================= */
+.option-content {
+  flex: 1;
+}
+
+.option-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.option-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.new-badge-option {
+  background: #8b5cf6;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.option-description {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+  .how2go-section {
+    padding: 32px 24px;
+  }
+
+  .options-grid {
+    gap: 18px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .how2go-section {
+    padding: 28px 16px;
+  }
+
+  .options-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .option-card {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .option-image-wrapper {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+  }
+
+  .option-title {
+    font-size: 15px;
+  }
+
+  .option-description {
+    font-size: 12.5px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+  .option-card {
+    align-items: flex-start;
+  }
+
+  .option-image-wrapper {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+  }
+}
