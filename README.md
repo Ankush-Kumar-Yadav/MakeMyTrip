@@ -22,36 +22,7 @@ npm install
 ```bash
 npm start
 ```
-
-3. Open [http://localhost:3000](http://localhost:3000) in your browser
-
-## Project Structure
-
-```
-MakeMyTrip/
-├── public/
-│   ├── index.html
-│   └── manifest.json
-├── src/
-│   ├── components/
-│   │   ├── Header.js
-│   │   ├── MainBookingTabs.js
-│   │   ├── FlightSearchForm.js
-│   │   ├── LoginModal.js
-│   │   └── OffersSection.js
-│   ├── styles/
-│   │   ├── Header.css
-│   │   ├── MainBookingTabs.css
-│   │   ├── FlightSearchForm.css
-│   │   ├── LoginModal.css
-│   │   └── OffersSection.css
-│   ├── App.js
-│   ├── App.css
-│   ├── index.js
-│   └── index.css
-├── package.json
-└── README.md
-```
+ 
 
 ## Technologies Used
 
